@@ -1,0 +1,20 @@
+# Model checkpoints & weights
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.onnx
+checkpoints/
+
+# Raw datasets & caches
+data/raw/
+.cache/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment & secrets
+.env
+.venv/
+venv/
